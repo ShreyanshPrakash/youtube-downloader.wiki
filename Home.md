@@ -13,3 +13,13 @@
 - Each video card will have a controller component which will fetch the video details and pass to the Video card
 - Basically, the Video Card will be a dumb component
 
+
+### Playlist | Channel :
+
+- In the first call, get the overall info of the playlist/ channel to show to the user. This can include total videos and maybe title and thumbnail of each video (--dump-single-json --flat-playlist)
+- Next make the call to get per video info one by one (--dump-json)
+
+
+
+
+
